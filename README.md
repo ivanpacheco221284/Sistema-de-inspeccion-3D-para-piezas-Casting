@@ -5,7 +5,7 @@ Autor:     Pablo Iván Pacheco García
 
 Matrícula: AL07181329
 
-📋 Resumen Ejecutivo
+📋 Resumen 
 Este proyecto desarrolla una solución de clasificación automática para inspección de calidad industrial utilizando técnicas de Machine Learning. El objetivo consiste en identificar piezas conformes (PASS) y no conformes (FAIL) a partir de mediciones dimensionales registradas durante el proceso de manufactura.
 
 La investigación se realizó utilizando Google Colab, el ecosistema Hugging Face y algoritmos de clasificación supervisada, evaluando y comparando el desempeño de tres modelos:
