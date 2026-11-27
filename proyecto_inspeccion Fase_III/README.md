@@ -1,7 +1,6 @@
 🚀 Sistema Inteligente de Inspección 3D para Piezas Casting
 Aplicación de Inteligencia Artificial, Automatización Industrial y MLOps para Manufactura Inteligente
 
-https://img.shields.io/badge/Python-3.10-blue https://img.shields.io/badge/FastAPI-REST_API-green https://img.shields.io/badge/Streamlit-Frontend-red https://img.shields.io/badge/Docker-Containerized-blue https://img.shields.io/badge/Machine_Learning-Random_Forest-orange https://img.shields.io/badge/Azure-Cloud_Scalable-0078D4
 
 📋 Descripción General
 
