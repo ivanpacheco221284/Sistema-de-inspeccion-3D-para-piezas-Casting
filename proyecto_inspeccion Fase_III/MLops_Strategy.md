@@ -1,7 +1,9 @@
 MLOPS_STRATEGY
+
 Sistema Inteligente de Inspección 3D para Piezas Casting
+
 1. Propósito
-Este documento define la estrategia de MLOps (Machine Learning Operations) para el proyecto Sistema Inteligente de Inspección 3D para Piezas Casting, con el objetivo de garantizar que el ciclo de vida del modelo de Inteligencia Artificial sea trazable, reproducible, escalable y gobernado de acuerdo con las mejores prácticas de la industria. 【1-497c17】【2-b4df8e】
+Este documento define la estrategia de MLOps (Machine Learning Operations) para el proyecto Sistema Inteligente de Inspección 3D para Piezas Casting, con el objetivo de garantizar que el ciclo de vida del modelo de Inteligencia Artificial sea trazable, reproducible, escalable y gobernado de acuerdo con las mejores prácticas de la industria. 
 
 La estrategia propuesta busca evolucionar el proyecto desde una solución funcional de Machine Learning hacia una plataforma empresarial alineada con los principios de:
 
@@ -11,7 +13,6 @@ DevOps
 Responsible AI
 Industria 4.0
 Smart Manufacturing
-【2-b4df8e】
 
 2. Objetivos de la Estrategia MLOps
 Objetivos Técnicos
@@ -27,7 +28,7 @@ Mantener la trazabilidad de decisiones.
 Escalar la solución a múltiples líneas y plantas.
 Reducir tiempos de implementación.
 Asegurar disponibilidad y continuidad operativa.
-【3-93ef7b】【2-b4df8e】
+
 
 3. Estado Actual del Proyecto
 Actualmente el proyecto cuenta con una arquitectura funcional que integra:
@@ -44,7 +45,7 @@ Gestión de Código
 GitHub
 Desarrollo
 Google Colab
-【1-497c17】
+
 
 4. Arquitectura MLOps Objetivo
 Pipeline Completo
@@ -82,12 +83,12 @@ Monitoring
          │
          ▼
 Retraining
-Esta arquitectura permite administrar el ciclo de vida completo del modelo de IA desde el desarrollo hasta la operación en producción. 【2-b4df8e】
+
+Esta arquitectura permite administrar el ciclo de vida completo del modelo de IA desde el desarrollo hasta la operación en producción.
 
 5. GitOps Strategy
 Repositorio Principal
-GitHub es el punto central de control del proyecto. 【1-497c17】
-
+GitHub es el punto central de control del proyecto. 
 Estrategia de Branches
 main
  │
@@ -98,6 +99,7 @@ main
  ├── feature/api-improvements
  │
  └── hotfix
+
 main
 Código estable y validado.
 
@@ -117,6 +119,7 @@ Pull Request.
 Revisión técnica.
 Evidencia de pruebas.
 Actualización de documentación.
+
 6. Gestión de Datos
 Data Management
 El éxito del modelo depende directamente de la calidad de datos.
@@ -145,6 +148,7 @@ Reglas de Negocio
 Validación dimensional.
 Consistencia de registros.
 Integridad del dataset.
+
 7. Entrenamiento del Modelo
 Algoritmo Actual
 Random Forest
@@ -154,7 +158,7 @@ Robustez.
 Interpretabilidad.
 Desempeño estable.
 Facilidad de mantenimiento.
-【1-497c17】
+
 
 Flujo de Entrenamiento
 Training Dataset
@@ -173,10 +177,10 @@ Performance Evaluation
 Métricas de Aceptación
 Métrica	Objetivo
 Accuracy	>95%
-Precision	>98%
+Precision>98%
 Recall	>97%
 F1 Score	>95%
-【2-b4df8e】
+
 
 8. Model Registry
 Objetivo
@@ -194,6 +198,7 @@ Versión	Estado
 v1.0	Producción
 v1.1	Validación
 v2.0	Planeada
+
 9. CI/CD Pipeline
 Herramienta Objetivo
 GitHub Actions
@@ -219,12 +224,13 @@ Beneficios
 Menor tiempo de despliegue.
 Mayor calidad.
 Menor riesgo operativo.
+
 10. Deployment Strategy
 Estado Actual
 Docker
 docker build -t sistema-inspeccion .
 docker run -p 8000:8000 sistema-inspeccion
-【1-497c17】
+
 
 Estado Futuro
 Azure Kubernetes Service (AKS)
@@ -234,7 +240,6 @@ Escalabilidad horizontal.
 Alta disponibilidad.
 Balanceo de carga.
 Recuperación automática.
-【2-b4df8e】
 
 11. Estrategia de Monitoreo
 Monitoreo Operativo
@@ -243,7 +248,6 @@ Indicador	Meta
 Disponibilidad	99.9%
 Latencia	<100 ms
 Throughput	>1000 inferencias/hora
-【2-b4df8e】
 
 Monitoreo del Modelo
 Métricas
@@ -257,6 +261,7 @@ Datos faltantes.
 Distribuciones.
 Outliers.
 Calidad general.
+
 12. Detección de Drift
 Data Drift
 ¿Qué se monitorea?
@@ -280,7 +285,6 @@ Performance Drift
 Latencia.
 Tiempo de inferencia.
 Consumo de recursos.
-【2-b4df8e】
 
 13. Estrategia de Retraining
 Cuándo Reentrenar
@@ -303,6 +307,7 @@ Monitoreo de drift	Semanal
 Auditoría técnica	Mensual
 Evaluación de fairness	Trimestral
 Retraining	Trimestral o según necesidad
+
 14. Responsible MLOps
 La estrategia MLOps se complementa con controles de IA Responsable.
 
@@ -313,7 +318,6 @@ Accountability.
 Auditability.
 Explainability.
 Traceability.
-【2-b4df8e】
 
 15. Roadmap MLOps
 Fase 1
@@ -327,7 +331,6 @@ Fase 1
 
 ✅ Versionamiento
 
-【1-497c17】
 
 Fase 2
 🔄 GitHub Actions
@@ -356,7 +359,6 @@ Fase 4
 
 🔄 Corporate AI Governance
 
-【2-b4df8e】
 
 16. Visión Final
 La visión de largo plazo consiste en transformar este proyecto en una plataforma corporativa de Inteligencia Artificial Industrial capaz de operar bajo una estrategia completa de MLOps, permitiendo:
@@ -377,7 +379,7 @@ La visión de largo plazo consiste en transformar este proyecto en una plataform
 
 ✅ Manufactura Inteligente basada en datos
 
-Esta estrategia permitirá que la solución evolucione desde una implementación local hacia una plataforma empresarial alineada con los principios de Industria 4.0 y transformación digital para manufactura avanzada. 【3-93ef7b】【1-497c17】【2-b4df8e】
+Esta estrategia permitirá que la solución evolucione desde una implementación local hacia una plataforma empresarial alineada con los principios de Industria 4.0 y transformación digital para manufactura avanzada. 
 
 Autor: Pablo Iván Pacheco García
 Documento: MLOps Strategy v1.0
