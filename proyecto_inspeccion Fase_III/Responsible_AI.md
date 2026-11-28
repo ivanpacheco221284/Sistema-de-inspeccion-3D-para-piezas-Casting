@@ -1,11 +1,14 @@
 RESPONSIBLE_AI
 Sistema Inteligente de Inspección 3D para Piezas Casting
+
 1. Introducción
+   
 La Inteligencia Artificial ofrece grandes oportunidades para transformar los procesos industriales mediante automatización, análisis predictivo y mejora continua. Sin embargo, la implementación de soluciones de IA en ambientes de manufactura requiere mecanismos que garanticen confiabilidad, transparencia, equidad, seguridad y responsabilidad.
 
-Este documento describe la estrategia de Inteligencia Artificial Responsable aplicada al proyecto Sistema Inteligente de Inspección 3D para Piezas Casting, desarrollado para automatizar la clasificación de piezas de fundición mediante modelos de Machine Learning e integración con sistemas industriales. 【1-3d6abd】【2-ca9d4a】
+Este documento describe la estrategia de Inteligencia Artificial Responsable aplicada al proyecto Sistema Inteligente de Inspección 3D para Piezas Casting, desarrollado para automatizar la clasificación de piezas de fundición mediante modelos de Machine Learning e integración con sistemas industriales. 
 
 2. Objetivo
+   
 Garantizar que la solución de Inteligencia Artificial:
 
 Sea confiable para ambientes industriales.
@@ -15,9 +18,10 @@ Sea auditable.
 Permita trazabilidad completa.
 Cumpla principios éticos y de gobernanza.
 Genere valor de negocio de manera segura.
-【2-ca9d4a】
+
 
 3. Marco de Referencia Utilizado
+   
 La evaluación de IA Responsable se basa en buenas prácticas internacionales y principios ampliamente aceptados dentro de la industria tecnológica.
 
 Referencias Consideradas
@@ -33,9 +37,10 @@ ISO/IEC 42001
 ISO 9001
 ISO 27001
 Principios de Gobierno de IA para Sistemas Industriales
-【2-ca9d4a】
+
 
 4. Principios de IA Responsable Aplicados
+   
 4.1 Fairness (Equidad)
 Objetivo
 Asegurar que el desempeño del modelo permanezca consistente bajo diferentes condiciones operativas.
@@ -59,7 +64,7 @@ False Positive Rate	<3%
 False Negative Rate	<1%
 Precision	>98%
 Recall	>97%
-【2-ca9d4a】
+
 
 4.2 Reliability & Safety (Confiabilidad y Seguridad)
 Objetivo
@@ -80,7 +85,6 @@ Métrica	Objetivo
 Accuracy	>95%
 Disponibilidad	99.9%
 Latencia	<100 ms
-【2-ca9d4a】
 
 4.3 Privacy & Security (Privacidad y Seguridad)
 Objetivo
@@ -97,7 +101,6 @@ Acceso no autorizado.
 Modificación de modelos.
 Pérdida de datos.
 Configuración incorrecta.
-【2-ca9d4a】
 
 4.4 Inclusiveness (Inclusión)
 Objetivo
@@ -113,7 +116,7 @@ Acciones
 Interfaz simplificada mediante Streamlit.
 Resultados fácilmente interpretables.
 Minimización de complejidad operativa.
-【1-3d6abd】
+
 
 4.5 Transparency (Transparencia)
 Objetivo
@@ -132,7 +135,6 @@ MODEL_CARD.md
 ROADMAP.md
 ARCHITECTURE.md
 CHANGELOG.md
-【1-3d6abd】【2-ca9d4a】
 
 4.6 Accountability (Responsabilidad)
 Objetivo
@@ -149,23 +151,22 @@ Revisiones periódicas.
 Auditorías técnicas.
 Gestión de riesgos.
 Seguimiento de métricas.
-【2-ca9d4a】
+
 
 5. Evaluación de Riesgos de IA
+   
 Riesgos Técnicos
 Riesgo	Impacto	Mitigación
 Data Drift	Medio	Monitoreo continuo
 Concept Drift	Alto	Reentrenamiento
 Datos Incorrectos	Alto	Validaciones
 Latencia	Medio	Optimización de infraestructura
-【2-ca9d4a】
 
 Riesgos Operativos
 Riesgo	Impacto	Mitigación
 Sensor descalibrado	Alto	MSA y calibración
 Error de configuración	Alto	Control de cambios
 Falla de comunicación	Medio	Monitoreo y alertas
-【2-ca9d4a】
 
 Riesgos de Negocio
 Riesgo	Impacto
@@ -173,9 +174,9 @@ Falsos positivos	Medio
 Falsos negativos	Crítico
 Decisiones incorrectas	Alto
 Pérdida de confianza	Alto
-【2-ca9d4a】
 
 6. Estrategia de Fairness
+   
 Variables Evaluadas
 Se consideran posibles diferencias de comportamiento por:
 
@@ -188,9 +189,8 @@ Acabado superficial.
 Objetivo
 Garantizar que el modelo mantenga niveles comparables de desempeño entre grupos equivalentes.
 
-【2-ca9d4a】
-
 7. Monitoreo Responsable
+   
 Monitoreo del Modelo
 Indicadores monitoreados:
 
@@ -212,9 +212,9 @@ Valores faltantes.
 Anomalías.
 Distribuciones estadísticas.
 Integridad de datos.
-【2-ca9d4a】
 
 8. Gobierno de IA
+   
 Controles Implementados
 Desarrollo
 GitHub para control de versiones.
@@ -228,9 +228,9 @@ Operación
 KPI definidos.
 Métricas de desempeño.
 Seguimiento de riesgos.
-【1-3d6abd】【2-ca9d4a】
 
-9. Estrategia de Auditoría
+10. Estrategia de Auditoría
+    
 Auditoría Técnica
 Validación de:
 
@@ -251,9 +251,9 @@ Técnica	Mensual
 Operativa	Mensual
 Fairness	Trimestral
 IA Responsable	Trimestral
-【2-ca9d4a】
 
 10. Roadmap de IA Responsable
+    
 Corto Plazo
 ✅ Evaluación inicial de Fairness
 
@@ -281,9 +281,9 @@ Largo Plazo
 
 🔄 Certificación ISO/IEC 42001
 
-【2-ca9d4a】
 
 11. Conclusión
+    
 La estrategia de Inteligencia Artificial Responsable definida para este proyecto busca asegurar que la solución de inspección inteligente opere bajo criterios de confiabilidad, seguridad, transparencia y responsabilidad.
 
 La combinación de prácticas de gobierno, monitoreo, auditoría y evaluación de sesgos permite que la solución evolucione hacia una plataforma empresarial alineada con los principios de Industria 4.0, MLOps y estándares modernos de gestión de Inteligencia Artificial.
