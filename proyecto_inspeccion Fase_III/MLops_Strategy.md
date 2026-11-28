@@ -1,6 +1,6 @@
 MLOPS_STRATEGY
 
-Sistema Inteligente de Inspección 3D para Piezas Casting
+🚀 Sistema Inteligente de Inspección 3D para Piezas Casting
 
 1. Propósito
 Este documento define la estrategia de MLOps (Machine Learning Operations) para el proyecto Sistema Inteligente de Inspección 3D para Piezas Casting, con el objetivo de garantizar que el ciclo de vida del modelo de Inteligencia Artificial sea trazable, reproducible, escalable y gobernado de acuerdo con las mejores prácticas de la industria. 
