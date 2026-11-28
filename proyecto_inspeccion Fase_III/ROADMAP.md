@@ -4,6 +4,7 @@ Visión Estratégica: Evolucionar una solución de inspección automatizada basa
 
 Estado Actual del Proyecto
 ✅ Completado
+
 Business Case
 Análisis de problemática de negocio.
 Evaluación financiera.
