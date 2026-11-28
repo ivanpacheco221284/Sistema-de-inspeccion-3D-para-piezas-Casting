@@ -4,7 +4,7 @@ Sistema Inteligente de Inspección 3D para Piezas Casting
 1. Descripción General
 La arquitectura del proyecto fue diseñada para automatizar la inspección de calidad de piezas de fundición (casting) mediante Inteligencia Artificial, integrando sensores industriales, procesamiento de datos, Machine Learning y plataformas escalables de despliegue.
 
-La solución permite capturar información dimensional de piezas, procesarla mediante algoritmos de Machine Learning y emitir automáticamente una clasificación de conformidad (PASS o FAIL) para apoyar los procesos de aseguramiento de calidad. 【1-4030bd】【2-8eab8b】
+La solución permite capturar información dimensional de piezas, procesarla mediante algoritmos de Machine Learning y emitir automáticamente una clasificación de conformidad (PASS o FAIL) para apoyar los procesos de aseguramiento de calidad.
 
 2. Arquitectura Actual
 Diagrama de Alto Nivel
@@ -42,7 +42,7 @@ Diagrama de Alto Nivel
 ┌──────────────────────┐
 │ PASS / FAIL Result   │
 └──────────────────────┘
-La arquitectura actual permite ejecutar inferencias en tiempo real utilizando una API REST y una interfaz gráfica que simplifica la interacción con operadores e ingenieros de calidad. 【1-4030bd】【2-8eab8b】
+La arquitectura actual permite ejecutar inferencias en tiempo real utilizando una API REST y una interfaz gráfica que simplifica la interacción con operadores e ingenieros de calidad. 
 
 3. Componentes de la Solución
 Sensor de Inspección
@@ -58,7 +58,7 @@ Alta precisión.
 Captura rápida.
 Aplicación industrial.
 Integración con sistemas de automatización.
-【3-933896】【2-8eab8b】
+
 
 Procesamiento de Datos
 Funciones
@@ -70,7 +70,7 @@ Tecnologías
 Python
 Pandas
 NumPy
-【1-4030bd】
+
 
 Motor de Inteligencia Artificial
 Modelo
@@ -89,7 +89,7 @@ Buen desempeño.
 Bajo riesgo de sobreajuste.
 Fácil mantenimiento.
 Aplicación industrial comprobada.
-【1-4030bd】
+
 
 API de Inferencia
 FastAPI
@@ -104,7 +104,7 @@ Baja latencia.
 Alto desempeño.
 Fácil integración.
 Escalabilidad.
-【1-4030bd】
+
 
 Interfaz de Usuario
 Streamlit
@@ -118,7 +118,7 @@ Beneficios
 Interfaz simple.
 Desarrollo rápido.
 Fácil mantenimiento.
-【1-4030bd】
+
 
 4. Infraestructura de Despliegue
 Docker
@@ -134,7 +134,7 @@ Portabilidad.
 Consistencia entre entornos.
 Escalabilidad.
 Facilidad de despliegue.
-【1-4030bd】
+
 
 5. Arquitectura de Datos
 Flujo de Información
@@ -162,7 +162,6 @@ Salidas
 PASS
 FAIL
 Resultado de clasificación
-【1-4030bd】【2-8eab8b】
 
 6. Arquitectura MLOps Objetivo
 Pipeline de Machine Learning
@@ -191,7 +190,7 @@ Reproducibilidad.
 Trazabilidad.
 Gobierno de modelos.
 Escalabilidad.
-【2-8eab8b】
+
 
 7. Arquitectura Cloud Objetivo
 La estrategia futura considera migrar la solución hacia Microsoft Azure para habilitar capacidades empresariales.
@@ -225,7 +224,6 @@ Administración centralizada.
 Integración multi-planta.
 Almacenamiento histórico.
 Analítica avanzada.
-【2-8eab8b】
 
 8. Observabilidad y Monitoreo
 Monitoreo de Aplicación
@@ -259,8 +257,6 @@ Cambios en el comportamiento del proceso.
 Performance Drift
 Degradación del desempeño del modelo.
 
-【2-8eab8b】
-
 9. Seguridad y Gobierno
 Controles Implementados
 Seguridad
@@ -277,7 +273,6 @@ ISO 9001
 ISO 27001
 ISO/IEC 42001
 Microsoft Responsible AI
-【2-8eab8b】
 
 10. Escalabilidad
 Estado Actual
@@ -295,7 +290,7 @@ Model Registry.
 Retraining Automático.
 Detección de Drift.
 Dashboards en Tiempo Real.
-【2-8eab8b】
+
 
 11. Decisiones Arquitectónicas Principales
 Decisión	Justificación
@@ -306,7 +301,7 @@ Docker	Portabilidad y despliegue
 GitHub	Control de versiones
 Azure	Escalabilidad empresarial
 MLOps	Gobierno y trazabilidad
-【1-4030bd】【2-8eab8b】
+
 
 12. Arquitectura Objetivo Final
 La visión de largo plazo es evolucionar esta solución hacia una plataforma de manufactura inteligente capaz de combinar:
