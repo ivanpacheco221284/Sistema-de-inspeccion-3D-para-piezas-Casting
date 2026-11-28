@@ -1,6 +1,6 @@
 ROADMAP
 Sistema Inteligente de Inspección 3D para Piezas Casting
-Visión Estratégica: Evolucionar una solución de inspección automatizada basada en Machine Learning hacia una plataforma empresarial de Industrial AI, MLOps y Smart Manufacturing capaz de operar en múltiples líneas de producción y plantas de manufactura. 【1-ff3b91】【2-5593bb】【3-4b850b】
+Visión Estratégica: Evolucionar una solución de inspección automatizada basada en Machine Learning hacia una plataforma empresarial de Industrial AI, MLOps y Smart Manufacturing capaz de operar en múltiples líneas de producción y plantas de manufactura. 
 
 Estado Actual del Proyecto
 ✅ Completado
@@ -28,7 +28,7 @@ Evaluación de Fairness.
 IA Responsable.
 Estrategia FinOps.
 Diseño de escalabilidad empresarial.
-【2-5593bb】【3-4b850b】
+
 
 Roadmap 2027
 Fase 1 - Madurez MLOps
@@ -110,6 +110,7 @@ Azure Kubernetes Service
  ┌────┼────────┐
  ▼    ▼        ▼
  ML   SQL   Data Lake
+
 Entregables
 Azure IoT Edge
 Captura distribuida de datos.
@@ -127,7 +128,6 @@ Escalabilidad horizontal.
 Beneficio Esperado
 Capacidad de soportar múltiples plantas y líneas de producción.
 
-【3-4b850b】
 
 Roadmap 2029
 Fase 4 - Predictive Quality
@@ -194,7 +194,6 @@ Largo Plazo
 Gobierno corporativo de IA.
 Cumplimiento de ISO/IEC 42001.
 Cumplimiento de principios Responsible AI.
-【3-4b850b】
 
 Indicadores de Éxito del Roadmap
 Indicador	Meta
@@ -206,7 +205,7 @@ Latencia	<100 ms
 Drift Detectado	<24 horas
 Frecuencia de Retraining	Trimestral
 Cobertura de Pruebas	>90%
-【3-4b850b】
+
 
 Visión Final
 El objetivo final es evolucionar el proyecto desde una solución local de clasificación de piezas hacia una plataforma corporativa de Inteligencia Artificial Industrial capaz de:
